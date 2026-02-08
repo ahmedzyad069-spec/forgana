@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Gana 💖</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    section {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+    }
+
+    h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 20px;
+      max-width: 600px;
+      line-height: 1.8;
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 30px;
+      font-size: 18px;
+      cursor: pointer;
+      background: #fff;
+      color: #ff5e78;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    .card {
+      background: rgba(255,255,255,0.2);
+      padding: 25px;
+      margin: 15px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      background: rgba(255,255,255,0.35);
+      transform: translateY(-5px);
+    }
+
+    footer {
+      padding: 20px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<section id="home">
+  <h1>Hi Gana 💖</h1>
+  <p>
+    This website is not random…  
+    It’s made especially for you.
+  </p>
+  <button onclick="goTo('message')">Enter 👀</button>
+</section>
+
+<section id="message" class="hidden">
+  <h1>A Message From Ziad 🤍</h1>
+  <p>
+    I might not always know how to say things,  
+    but every detail here exists because you matter to me.  
+    You’re calm, beautiful, and different… in the best way.
+  </p>
+  <button onclick="goTo('memories')">Next ✨</button>
+</section>
+
+<section id="memories" class="hidden">
+  <h1>Things That Remind Me of You 🌸</h1>
+
+  <div class="card" onclick="alert('Your smile can change my whole mood ❤️')">
+    😊 Your Smile
+  </div>
+
+  <div class="card" onclick="alert('Your voice feels like home 🎧')">
+    🎧 Your Voice
+  </div>
+
+  <div class="card" onclick="alert('You bring peace without trying 🤍')">
+    ☕ Your Calm
+  </div>
+
+  <div class="card" onclick="alert('You’re special… just the way you are 💌')">
+    💌 You
+  </div>
+
+  <button onclick="goTo('surprise')">One Last Thing 😌</button>
+</section>
+
+<section id="surprise" class="hidden">
+  <h1>Just So You Know 💖</h1>
+  <p>
+    If the whole world gets loud,  
+    you’ll always be my quiet place.  
+    And this page… is a small proof.
+  </p>
+</section>
+
+<footer>
+  Made with ❤️ by Ziad — for Gana
+</footer>
+
+<script>
+  function goTo(id) {
+    document.querySelectorAll('section').forEach(sec => {
+      sec.classList.add('hidden');
+    });
+    document.getElementById(id).classList.remove('hidden');
+  }
+</script>
+
+</body>
+</html>
